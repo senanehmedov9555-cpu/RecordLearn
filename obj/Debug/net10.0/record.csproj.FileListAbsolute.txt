@@ -1,0 +1,14 @@
+C:\Users\Quba FRITL_13\source\repos\Record\bin\Debug\net10.0\record.exe
+C:\Users\Quba FRITL_13\source\repos\Record\bin\Debug\net10.0\record.deps.json
+C:\Users\Quba FRITL_13\source\repos\Record\bin\Debug\net10.0\record.runtimeconfig.json
+C:\Users\Quba FRITL_13\source\repos\Record\bin\Debug\net10.0\record.dll
+C:\Users\Quba FRITL_13\source\repos\Record\bin\Debug\net10.0\record.pdb
+C:\Users\Quba FRITL_13\source\repos\Record\obj\Debug\net10.0\record.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Quba FRITL_13\source\repos\Record\obj\Debug\net10.0\record.AssemblyInfoInputs.cache
+C:\Users\Quba FRITL_13\source\repos\Record\obj\Debug\net10.0\record.AssemblyInfo.cs
+C:\Users\Quba FRITL_13\source\repos\Record\obj\Debug\net10.0\record.csproj.CoreCompileInputs.cache
+C:\Users\Quba FRITL_13\source\repos\Record\obj\Debug\net10.0\record.dll
+C:\Users\Quba FRITL_13\source\repos\Record\obj\Debug\net10.0\refint\record.dll
+C:\Users\Quba FRITL_13\source\repos\Record\obj\Debug\net10.0\record.pdb
+C:\Users\Quba FRITL_13\source\repos\Record\obj\Debug\net10.0\record.genruntimeconfig.cache
+C:\Users\Quba FRITL_13\source\repos\Record\obj\Debug\net10.0\ref\record.dll
